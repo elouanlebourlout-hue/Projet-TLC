@@ -1,0 +1,13 @@
+function pair :
+read X
+%
+A := X; B := (cons nil X)
+%
+write A, B
+
+function main :
+read X
+%
+OnlyOne := (pair X)
+%
+write OnlyOne

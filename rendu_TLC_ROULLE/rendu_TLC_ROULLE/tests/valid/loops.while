@@ -1,0 +1,27 @@
+function reverse :
+read L
+%
+    Acc := nil;
+    foreach X in L do
+        Acc := (cons X Acc)
+    od
+%
+write Acc
+
+function double :
+read X
+%
+    for X do
+        X := (cons nil X)
+    od
+%
+write X
+
+function main :
+read N, L
+%
+    D := (double N);
+    R := (reverse L);
+    OutD := (cons int D)
+%
+write OutD, R

@@ -1,0 +1,6 @@
+function main :
+read X
+%
+R := (inconnue X)
+%
+write R

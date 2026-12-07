@@ -1,0 +1,7 @@
+function main :
+read
+%
+    S := (cons string (list bonjour le monde));
+    T := (cons raw (list a b c))
+%
+write S, T

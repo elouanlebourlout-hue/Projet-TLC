@@ -1,0 +1,13 @@
+function id :
+read X
+%
+R := X
+%
+write R
+
+function main :
+read X, Y
+%
+R := (id X Y)
+%
+write R

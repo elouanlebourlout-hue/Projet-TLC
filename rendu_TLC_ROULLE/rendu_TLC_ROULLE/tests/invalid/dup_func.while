@@ -1,0 +1,20 @@
+function f :
+read X
+%
+R := X
+%
+write R
+
+function f :
+read Y
+%
+R := Y
+%
+write R
+
+function main :
+read
+%
+nop
+%
+write R

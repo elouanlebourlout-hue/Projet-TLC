@@ -1,0 +1,13 @@
+function bad :
+read X, X
+%
+R := X
+%
+write R
+
+function main :
+read
+%
+nop
+%
+write R

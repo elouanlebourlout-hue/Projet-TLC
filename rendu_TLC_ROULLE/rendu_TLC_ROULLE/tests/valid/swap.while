@@ -1,0 +1,8 @@
+function main :
+read A, B
+%
+    A, B := B, A;
+    OutA := (cons int A);
+    OutB := (cons int B)
+%
+write OutA, OutB

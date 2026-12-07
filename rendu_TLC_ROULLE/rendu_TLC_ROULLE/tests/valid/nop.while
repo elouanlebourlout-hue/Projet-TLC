@@ -1,0 +1,7 @@
+// Test minimal : commande nop et retour nil par defaut
+function main :
+read
+%
+    nop
+%
+write Result

@@ -1,0 +1,6 @@
+function main :
+read X
+%
+if X then R := nil
+%
+write R

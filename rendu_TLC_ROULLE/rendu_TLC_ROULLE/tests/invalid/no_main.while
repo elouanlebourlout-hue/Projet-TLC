@@ -1,0 +1,6 @@
+function helper :
+read X
+%
+R := (cons nil X)
+%
+write R

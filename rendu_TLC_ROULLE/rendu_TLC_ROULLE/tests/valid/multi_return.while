@@ -1,0 +1,38 @@
+function sub :
+read A, B
+%
+    Res := A;
+    for B do Res := (tl Res) od
+%
+write Res
+
+function geq? :
+read A, B
+%
+    Diff := (sub B A);
+    if Diff then Res := nil else Res := (cons nil nil) fi
+%
+write Res
+
+function divmod :
+read A, B
+%
+    Q := nil;
+    R := A;
+    if B then
+        while (geq? R B) do
+            R := (sub R B);
+            Q := (cons nil Q)
+        od
+    fi
+%
+write Q, R
+
+function main :
+read A, B
+%
+    Q, R := (divmod A B);
+    OutQ := (cons int Q);
+    OutR := (cons int R)
+%
+write OutQ, OutR

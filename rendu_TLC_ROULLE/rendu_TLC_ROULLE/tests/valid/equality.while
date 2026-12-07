@@ -1,0 +1,7 @@
+function main :
+read A, B
+%
+    Eq := A =? B;
+    Out := (cons bool Eq)
+%
+write Out
