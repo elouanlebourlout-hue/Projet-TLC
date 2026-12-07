@@ -1,0 +1,21 @@
+# Maven / Java build artifacts
+target/
+dependency-reduced-pom.xml
+*.class
+*.jar
+
+# Compilations C / tests locaux
+*.exe
+*.out
+*.o
+*.generated.c
+
+# ANTLRWorks output
+grammar/output/
+
+# IDE & OS
+.vscode/
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
